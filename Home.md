@@ -9,8 +9,11 @@
 ` NEXTBasic.exe source.nbs -rFF0000 -sFFFFFF -v`
 
   -r Define o Endereço de inicio da memoria RAM onde as variáveis (Heap) serão alocadas.
+
   -s Define o Endereço de inicio do Stack Pointer.
+
   -v Faz o compilador gerar a Vector Table.
+
 
   Se você não gosta de lidar com o terminal ou com scripts em batch, também temos disponível uma versão do NEXTBasic integrada a uma IDE própria de desenvolvimento que compila e roda o emulador automaticamente: [https://github.com/AlcaTechStudio/Alcatech_NextBasicMC68000_IDE](https://github.com/AlcaTechStudio/Alcatech_NextBasicMC68000_IDE)
 
