@@ -21,7 +21,7 @@ End Sub
 ```
 
 
-#Funções
+# Funções
 
   As funções, são muito similares a subrotinas, porem ao contrario destas elas podem retornar valores, sendo que uma função deve sempre ser chamada dentro do escopo de uma expressão matemática, sendo também necessário especificar em sua declaração que tipo de valor a função retorna.
 
