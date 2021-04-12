@@ -42,10 +42,11 @@ character.x = 0
 
   É possível declarar matrizes de estruturas de dados, porem apenas matrizes unidimensionais por enquanto. 
 
+# Casting
 
   O casting de variáveis é feito automaticamente pelo compilador sempre que variáveis de tipos diferentes são misturadas em expressões matemáticas ou operações de atribuição de valor, sendo que a variável de tipo diferente é convertida automaticamente (assim que é lida da memoria) para o tipo da variável no qual será salva o valor resultante da operação.
 
-  Por exemplo, ao misturar variáveis Fixed em uma operação em que o resultado será salvo numa variável do tipo Inteira, o compilador vai converter para inteiro os valores das variaveis envolvidas assim que elas foram lidas da memoria (no caso de variáveis fixed isso é feitos descartando o valor após o ponto, ou estendendo/contraindo o Data Wide da variável nos demais tipos). 
+  Por exemplo, ao misturar variáveis Fixed em uma operação em que o resultado será salvo numa variável do tipo Inteira, o compilador vai converter para inteiro os valores das variaveis envolvidas assim que elas forem lidas da memoria (no caso de variáveis fixed isso é feitos descartando o valor após o ponto, ou estendendo/contraindo o Data Wide da variável nos demais tipos). 
 
 ```VB
 dim _fixed_1 as fixed = 3.5
