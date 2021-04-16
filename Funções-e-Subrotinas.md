@@ -1,11 +1,11 @@
 # Subrotinas
 
 
- Sub Rotinas são trechos de código para o qual podemos pular arbitrariamente e retornar depois, geralmente são utilizadas para automatizar tarefas que precisam ser feitas varias vezes, de maneira que ao invés de ficar reescrevendo os procedimento é possível apenas "pular" para a subrotina quando necessário.
+ Sub Rotinas são trechos de código para o qual podemos pular arbitrariamente e retornar depois, geralmente são utilizadas para automatizar tarefas que precisam ser feitas varias vezes, de maneira que ao invés de ficar reescrevendo os procedimentos é possível apenas "pular" para a subrotina quando necessário.
 
-  Uma Subrotina pode receber parâmetros, porem não pode retornar nenhum valor, sendo que elas devem ser chamadas sempre fora de uma expressão matematica (ao contrario das funções).
+  Uma Subrotina pode receber parâmetros, porem não pode retornar nenhum valor, sendo que elas devem ser chamadas sempre fora de uma expressão matemática (ao contrario das funções).
 
-  Os parâmetros são passados via Stack e podem ser passado por Valor ou por Referencia, sendo que parâmetros passados por referencia podem ser acessados como um Array, funcionando de maneira muito Similar a ponteiros.
+  Os parâmetros são passados via Stack e podem ser passados por Valor ou por Referencia, sendo que parâmetros passados por referencia podem ser acessados como um Array, funcionando de maneira muito Similar a ponteiros.
 
 ```VB
 do
@@ -23,7 +23,7 @@ End Sub
 
 # Funções
 
-  As funções, são muito similares a subrotinas, porem ao contrario destas elas podem retornar valores, sendo que uma função deve sempre ser chamada dentro do escopo de uma expressão matemática, sendo também necessário especificar em sua declaração que tipo de valor a função retorna.
+  As funções, são muito similares a subrotinas, porem ao contrario destas, elas podem retornar valores, sendo que uma função deve sempre ser chamada dentro do escopo de uma expressão matemática, sendo também necessário especificar em sua declaração que tipo de valor a função retorna.
 
 ```VB
 do
