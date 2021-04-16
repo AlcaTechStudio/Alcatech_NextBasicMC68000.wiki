@@ -2,7 +2,7 @@
 
    O NEXTBasic oferece diversas ferramentas para facilitar a inserção de rotinas em assembly no Source Code, isso pode ser feito importando diretamente um Arquivo `.asm` como explicado aqui [Importando Arquivos Externos](https://github.com/AlcaTechStudio/Alcatech_NextBasicMC68000/wiki/Importando-Arquivos-Externos)
 
-  Existem diversas outras formas, como usar a função _asm() para incluir uma intrução em assembly de maneira inline, por exemplo:
+  Existem diversas outras formas, como usar a função _asm() para incluir uma instrução em assembly de maneira inline, por exemplo:
 
 ```VB
 _asm("Move.l D0,D1")
@@ -18,7 +18,7 @@ _asm_block #__
 __# _asm_block_end
 ``` 
 
- Alem desses recursos ainda é possível manipular diretamente registradores do sistema e posições de memoria por meio das funções push() e pop() e peek() e poke(), respectivamente.  Por exemplo, para declarar uma Função em Assembly que recebe como parâmetro valores nos registradores D0 e D1 do MC68000 e devolve o resultado no Registrador D5 podemos usar:
+ Alem desses recursos ainda é possível manipular diretamente registradores do sistema e posições de memoria por meio das funções push(), pop(), peek() e poke(), respectivamente.  Por exemplo, para declarar uma Função em Assembly que recebe como parâmetro valores nos registradores D0 e D1 do MC68000 e devolve o resultado no Registrador D5 podemos usar:
 
 ```VB
 Function funcao_asm(Byval v1 as word, Byval v2 as word) as word
@@ -34,7 +34,7 @@ return Pop( "D5" as Word) 'Retorna o resultado da função em ASM salvo em D5
 End Function
 ```
 
- O comando push deve ser usado com cautela, pois caso o data type da variável "pushada" para o registrador for diferente do valor especificado no comando Push() o compilador vai tentar fazer o casting e para isso geralmente o registrado D0 é utilizado, o que significa que o valor dele será Sobrescrito! Exemplo:
+ O comando push deve ser usado com cautela, pois caso o data type da variável "pushada" para o registrador seja diferente do valor especificado no comando Push() o compilador vai tentar fazer o casting da variável e para isso geralmente o registrador D0 é utilizado, o que significa que o valor dele será Sobrescrito! Exemplo:
 
 ```VB
 dim x as long
@@ -62,18 +62,18 @@ move.w _local_y(A6),D0
  jmp Nome_Label  
 ```
 
-  Também é possível manipular diretamente Basic posições de memoria por meio das funções peek() e poke(), sendo necessário apenas especificar o data wide dos dados que vamos ler ou gravar e o endereço da memoria:
+  Também é possível manipular diretamente em Basic posições de memoria por meio das funções peek() e poke(), sendo necessário apenas especificar o data wide dos dados que vamos ler ou gravar e o endereço da memoria:
 
 ```VB
 x = peek(&hA00104 as byte) ' Lê um Byte do Endereço &hA00104
 poke(x as byte , &hA00104) ' Grava o valor de X no Endereço &hA00104
 ```
 
-  Outra forma Eficaz de acessar diretamente a memoria é por meio do comando sysreg, ele permite "declarar uma variável" vinculada diretamente a um endereço especifico de Memoria e manipular esse endereço referenciando essa variável. Por exemplo:
+  Outra forma eficaz de acessar diretamente a memoria é por meio do comando sysreg, ele permite "declarar uma variável" vinculada diretamente a um endereço especifico de Memoria e manipular esse endereço referenciando essa variável. Por exemplo:
 ```VB
-Sysreg VDP_CTRL  as integer at &hC00004 'Declara uma variável associada ao endereço do Registrador de controle do VDP
+Sysreg VDP_CTRL  as integer at &hC00004 'Declara uma variável associada ao endereço $C00004
 
-dim status_reg_value as integer = VDP_CTRL 'Lê o Estado do registrador de Status do VDP
+dim status_reg_value as integer = VDP_CTRL 'Lê o valor no endereço de memoria $C00004
 ```
 
 
