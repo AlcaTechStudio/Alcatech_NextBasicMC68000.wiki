@@ -8,6 +8,7 @@
 |*    | Multiplicação|
 |/     | Divisão com maior precedência que a multiplicação (é realizada antes da multiplicação)|
 |\     | Divisão com menor precedência que a multiplicação (é realizada depois da multiplicação)|
+| MOD | Resto de divisão|
 |~    | Not Bitwise|
 |<<  | Deslocamento para a esquerda|
 |>>  | Deslocamento para a direita|
