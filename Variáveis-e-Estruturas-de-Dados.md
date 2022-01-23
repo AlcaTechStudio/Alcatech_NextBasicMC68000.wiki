@@ -17,14 +17,16 @@ Dim variavel as integer
 |Long|32 Bits|
 
   Variáveis Fixed podem representar valores de 0.00 até 511.99 caso sejam Unsigned ou -255.00 até +255.99 caso sejam Signed, Por padrão uma Variável declarada é definida automaticamente como Unsigned, a menos que a Tag "Signed" seja inserida antes do tipo da variável.
-
+```VB
+Dim variavel as Signed integer
+```
   Vetores e matrizes Bidimensionais são suportadas também, sendo que usamos sempre Colchetes '[' ']' para nos referirmos aos elementos da Matriz
 ```VB 
 Dim vetor[10] as integer
 Dim matriz[10,10] as long
 ```
 
-  Tambem é possível declarar estruturas de dados por meio da tag 'Structure', sendo necessario nesse caso usar a tag "new" ao declarar um elemento pertencente a essa estrutura
+  Também é possível declarar estruturas de dados por meio da tag 'Structure', sendo necessário nesse caso usar a tag "new" ao declarar um elemento pertencente a essa estrutura
 
 ```VB
 Structure Sprite
